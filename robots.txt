@@ -1,0 +1,3 @@
+Sitemap: https://2027fanqiangbk.vip/sitemap.xml
+User-agent:*
+Disallow:

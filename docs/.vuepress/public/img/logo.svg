@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#E0F2FE"/>
+    </linearGradient>
+  </defs>
+  <!-- 现代圆角六边形科技徽章 -->
+  <path d="M64 6L114 34V94L64 122L14 94V34Z" fill="url(#bg)"/>
+  <path d="M64 13L108 38V90L64 115L20 90V38Z" fill="none" stroke="rgba(45,212,191,0.35)" stroke-width="2"/>
+  <!-- 穿破壁垒的折线光束 + 节点 -->
+  <path d="M34 78L56 50L70 64L94 38" fill="none" stroke="url(#beam)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M76 38H94V56" fill="none" stroke="#2DD4BF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- 中心枢纽微光点 -->
+  <circle cx="34" cy="78" r="6" fill="#2DD4BF"/>
+  <circle cx="56" cy="50" r="5" fill="#FFFFFF"/>
+</svg>

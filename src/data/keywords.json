@@ -1,0 +1,56 @@
+[
+  {
+    "dimension": "一级核心词",
+    "intent": "全站导航与百科总览",
+    "keywords": "机场推荐, 机场排行, 机场排名, 机场排行榜, 机场评测, 机场导航, 机场指南, 机场大全, 稳定机场, 靠谱机场, 性价比机场, 梯子推荐, 科学上网",
+    "target": "/airport/"
+  },
+  {
+    "dimension": "二级商业词",
+    "intent": "预算对比与购买决策",
+    "keywords": "便宜机场, 低价机场, 老牌机场, 高速机场, 专线机场, 低延迟机场, 大流量机场, 月付机场, 季付机场, 年付机场, 备用机场, 机场优惠码, 机场价格对比",
+    "target": "/prices/"
+  },
+  {
+    "dimension": "三级品牌词",
+    "intent": "品牌实体检索与精准注册转化",
+    "keywords": "闪电鼠评测, 闪电鼠官网, 闪电鼠优惠码sd88, 大佬云评测, 云界线, 榴莲云, 环球梯, 神行加速, 23家品牌独立档案",
+    "target": "/blog/shandianshu-review/"
+  },
+  {
+    "dimension": "使用场景词",
+    "intent": "细分场景与 AI/流媒体解锁",
+    "keywords": "新手机场, 学生机场, 家庭机场, 多设备机场, 办公机场, ChatGPT机场, Claude机场, Gemini机场, Netflix机场, YouTube加速, TikTok网络",
+    "target": "/article/ai-streaming-guide/"
+  },
+  {
+    "dimension": "客户端软件词",
+    "intent": "客户端选型与兼容性查询",
+    "keywords": "Clash Verge Rev, Clash Meta, Mihomo, FlClash, Clash Mi, v2rayN, v2rayNG, Shadowrocket, Stash, sing-box, Hiddify, Karing, OpenClash",
+    "target": "/clients/"
+  },
+  {
+    "dimension": "线路与协议词",
+    "intent": "底层线路与协议原理科普",
+    "keywords": "IEPL机场, IPLC机场, BGP机场, 中转机场, 原生IP, 香港节点, 日本节点, 新加坡节点, 美国节点, VLESS, Trojan, Shadowsocks, Hysteria 2",
+    "target": "/article/protocols-guide/"
+  },
+  {
+    "dimension": "教程与故障词",
+    "intent": "订阅导入与网络排错",
+    "keywords": "机场使用教程, 订阅导入, 分流规则, TUN模式, DNS配置, 节点超时, 订阅失败, 机场连接不上, 网络故障排查",
+    "target": "/article/troubleshooting-guide/"
+  },
+  {
+    "dimension": "风险与替代词",
+    "intent": "避坑预警与安全核验",
+    "keywords": "机场跑路, 机场跑路预警, 机场避坑, 机场安全性, 机场平替, 虚假测速, 长期订阅风险, 免费机场风险",
+    "target": "/scamvpn/sample-risk/"
+  },
+  {
+    "dimension": "VPN与加速器扩展",
+    "intent": "跨品类认知与替代比较",
+    "keywords": "VPN推荐, 付费VPN, 手机VPN, 电脑VPN, VPN与机场区别, VPN与代理区别, 网络加速器对比",
+    "target": "/article/vpn-vs-proxy/"
+  }
+]

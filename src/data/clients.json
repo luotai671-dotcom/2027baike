@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Clash Verge Rev",
+    "slug": "clash-verge-rev",
+    "platforms": ["Windows", "macOS", "Linux"],
+    "core": "Mihomo (Clash.Meta)",
+    "protocols": ["VLESS", "Trojan", "Shadowsocks", "Hysteria 2"],
+    "openSource": true,
+    "tunSupport": true,
+    "recommend": "桌面端首选，界面现代、规则分流与 TUN 模式完善"
+  },
+  {
+    "name": "Mihomo Party",
+    "slug": "mihomo-party",
+    "platforms": ["Windows", "macOS", "Linux"],
+    "core": "Mihomo (Clash.Meta)",
+    "protocols": ["VLESS", "Trojan", "Shadowsocks", "Hysteria 2"],
+    "openSource": true,
+    "tunSupport": true,
+    "recommend": "桌面端热门开源客户端，开箱即用体验好"
+  },
+  {
+    "name": "FlClash",
+    "slug": "flclash",
+    "platforms": ["Windows", "macOS", "Linux", "Android"],
+    "core": "Clash.Meta",
+    "protocols": ["VLESS", "Trojan", "Shadowsocks", "Hysteria 2"],
+    "openSource": true,
+    "tunSupport": true,
+    "recommend": "基于 Flutter 的跨平台多端统一客户端"
+  },
+  {
+    "name": "Clash Mi",
+    "slug": "clash-mi",
+    "platforms": ["Windows", "macOS", "Android", "iOS"],
+    "core": "Mihomo",
+    "protocols": ["VLESS", "Trojan", "Shadowsocks", "Hysteria 2"],
+    "openSource": true,
+    "tunSupport": true,
+    "recommend": "支持 iOS 与全平台的新生代 Mihomo 内核客户端"
+  },
+  {
+    "name": "v2rayN",
+    "slug": "v2rayn",
+    "platforms": ["Windows", "Linux", "macOS"],
+    "core": "Xray / sing-box / Mihomo",
+    "protocols": ["VLESS", "Trojan", "Shadowsocks", "Hysteria 2"],
+    "openSource": true,
+    "tunSupport": true,
+    "recommend": "Windows 老牌多内核工具，支持 Xray-core 与 sing-box"
+  },
+  {
+    "name": "v2rayNG",
+    "slug": "v2rayng",
+    "platforms": ["Android"],
+    "core": "Xray-core",
+    "protocols": ["VLESS", "Trojan", "Shadowsocks", "Hysteria 2"],
+    "openSource": true,
+    "tunSupport": true,
+    "recommend": "Android 轻量级经典客户端，省电稳定"
+  },
+  {
+    "name": "Shadowrocket",
+    "slug": "shadowrocket",
+    "platforms": ["iOS"],
+    "core": "自研多协议内核",
+    "protocols": ["VLESS", "Trojan", "Shadowsocks", "Hysteria 2"],
+    "openSource": false,
+    "tunSupport": true,
+    "recommend": "iOS 端最普及的轻量全能客户端（需外区 App Store）"
+  },
+  {
+    "name": "Stash",
+    "slug": "stash",
+    "platforms": ["iOS", "macOS"],
+    "core": "Clash 兼容内核",
+    "protocols": ["VLESS", "Trojan", "Shadowsocks", "Hysteria 2"],
+    "openSource": false,
+    "tunSupport": true,
+    "recommend": "苹果生态专属 Clash 规则客户端，支持多设备同步"
+  },
+  {
+    "name": "sing-box",
+    "slug": "sing-box",
+    "platforms": ["Windows", "macOS", "Linux", "Android", "iOS"],
+    "core": "sing-box",
+    "protocols": ["VLESS", "Trojan", "Shadowsocks", "Hysteria 2"],
+    "openSource": true,
+    "tunSupport": true,
+    "recommend": "新一代通用代理平台，极客与全平台进阶首选"
+  },
+  {
+    "name": "Hiddify",
+    "slug": "hiddify",
+    "platforms": ["Windows", "macOS", "Linux", "Android", "iOS"],
+    "core": "sing-box",
+    "protocols": ["VLESS", "Trojan", "Shadowsocks", "Hysteria 2"],
+    "openSource": true,
+    "tunSupport": true,
+    "recommend": "开源多平台傻瓜式客户端，新手友好"
+  },
+  {
+    "name": "Karing",
+    "slug": "karing",
+    "platforms": ["Windows", "macOS", "Android", "iOS"],
+    "core": "sing-box",
+    "protocols": ["VLESS", "Trojan", "Shadowsocks", "Hysteria 2"],
+    "openSource": true,
+    "tunSupport": true,
+    "recommend": "兼容 Clash 与 sing-box 订阅的新锐全平台客户端"
+  },
+  {
+    "name": "OpenClash",
+    "slug": "openclash",
+    "platforms": ["OpenWrt 软路由"],
+    "core": "Mihomo (Clash.Meta)",
+    "protocols": ["VLESS", "Trojan", "Shadowsocks", "Hysteria 2"],
+    "openSource": true,
+    "tunSupport": true,
+    "recommend": "家庭路由器透明代理与全屋科学上网首选插件"
+  }
+]

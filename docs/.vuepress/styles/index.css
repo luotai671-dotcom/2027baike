@@ -1,0 +1,41 @@
+.article-engagement-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* 顶部导航栏色彩与层次优化 */
+.vp-navbar {
+  border-bottom: 1px solid #dbeafe;
+  box-shadow: 0 2px 10px rgba(30, 58, 138, 0.04);
+}
+.vp-navbar-menu .navbar-menu-link {
+  padding: 6px 11px;
+  border-radius: 8px;
+  font-weight: 600;
+  color: #1e293b;
+  transition: all 0.18s ease;
+}
+.vp-navbar-menu .navbar-menu-link:hover,
+.vp-navbar-menu .navbar-menu-link.active {
+  background: #eff6ff;
+  color: #1e3a8a;
+}
+.vp-navbar-menu > .navbar-menu-link:first-of-type {
+  background: linear-gradient(135deg, #1e3a8a 0%, #0f766e 100%);
+  color: #ffffff;
+}
+.vp-navbar-menu > .navbar-menu-link:first-of-type:hover {
+  opacity: 0.92;
+  color: #ffffff;
+}
+
+/* Plume 导航栏多客户端下拉菜单横向三列展开 */
+.vp-navbar-menu .vp-flyout .menu .vp-menu {
+  min-width: 480px;
+}
+.vp-navbar-menu .vp-flyout .menu .vp-menu .items {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4px;
+}

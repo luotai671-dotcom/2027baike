@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>正在前往外部服务商官网 - 2027翻墙百科</title>
+  <style>
+    :root { --primary: #1E3A8A; --accent: #0F766E; --bg: #F8FAFC; --text: #0F172A; --muted: #475569; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif; background: var(--bg); color: var(--text); display: grid; place-items: center; min-height: 100vh; padding: 20px; }
+    .gate-card { max-width: 540px; width: 100%; background: #fff; border: 1px solid #E2E8F0; border-radius: 16px; padding: 28px; box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06); }
+    .badge { display: inline-block; padding: 4px 10px; border-radius: 999px; background: #EFF6FF; color: var(--primary); font-size: 12px; font-weight: 600; }
+    h1 { font-size: 1.35rem; margin: 14px 0 8px; }
+    p { color: var(--muted); font-size: 14px; line-height: 1.7; margin: 8px 0; }
+    .url-box { padding: 10px 12px; background: #F1F5F9; border-radius: 8px; font-family: ui-monospace, monospace; font-size: 12px; word-break: break-all; color: #334155; margin: 14px 0; }
+    .actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 18px; }
+    .btn { display: inline-block; padding: 10px 18px; border-radius: 8px; font-size: 14px; font-weight: 600; text-decoration: none; cursor: pointer; }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-secondary { background: #fff; color: var(--primary); border: 1px solid #CBD5E1; }
+  </style>
+</head>
+<body>
+  <main class="gate-card">
+    <span class="badge">2027翻墙百科 · 安全外链网关</span>
+    <h1>即将离开本站，前往第三方官网</h1>
+    <p><strong>推广披露：</strong>该目标地址含推广链接，通过链接注册可能为本站带来佣金。本站不冒充任何服务商官方，不承诺退款、隐私、安全及服务质量，建议首次优先月付实测。</p>
+    <div id="target-url" class="url-box">正在解析目标地址...</div>
+    <p id="countdown" style="font-size:13px;color:#0F766E;"></p>
+    <div class="actions">
+      <a id="go-now" class="btn btn-primary" href="./index.html" rel="nofollow sponsored noopener noreferrer">立即前往官网</a>
+      <a class="btn btn-secondary" href="./index.html">返回首页</a>
+    </div>
+  </main>
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var raw = params.get('target') || '';
+      var urlEl = document.getElementById('target-url');
+      var btnEl = document.getElementById('go-now');
+      var cdEl = document.getElementById('countdown');
+
+      if (!/^https?:\/\//i.test(raw)) {
+        urlEl.textContent = '目标链接无效或缺少 https:// 参数，请返回首页重新选择。';
+        btnEl.style.display = 'none';
+        return;
+      }
+
+      urlEl.textContent = raw;
+      btnEl.href = raw;
+      var sec = 3;
+      cdEl.textContent = sec + ' 秒后自动跳转...（如未自动跳转请点击上方按钮）';
+      var timer = setInterval(function () {
+        sec--;
+        if (sec <= 0) {
+          clearInterval(timer);
+          window.location.replace(raw);
+        } else {
+          cdEl.textContent = sec + ' 秒后自动跳转...（如未自动跳转请点击上方按钮）';
+        }
+      }, 1000);
+    })();
+  </script>
+</body>
+</html>
